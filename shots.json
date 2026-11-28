@@ -1,0 +1,6 @@
+[
+  { "file": "1-start.jpg", "query": "?shot=start&seed=1", "viewport": { "width": 1280, "height": 800 } },
+  { "file": "2-play.jpg", "query": "?shot=play&seed=1", "viewport": { "width": 1280, "height": 800 } },
+  { "file": "3-duck.jpg", "query": "?shot=play2&seed=1", "viewport": { "width": 1280, "height": 800 } },
+  { "file": "4-end.jpg", "query": "?shot=end&seed=1", "viewport": { "width": 1280, "height": 800 } }
+]
